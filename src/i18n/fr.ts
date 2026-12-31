@@ -30,7 +30,6 @@ export const fr = {
   },
   "hero": {
     "seeResults": "Voir les résultats",
-    "photoCap": "Photo d'Alex · portrait au travail",
     "t1Title": "Annonce Google en ligne",
     "t1Sub": "« skis de fond »",
     "t2Title": "Nouvelle commande",

@@ -1,5 +1,7 @@
 ---
+import { Image } from 'astro:assets';
 import type { Dict } from '../i18n';
+import avatar from '../assets/alexandre-majeau-avatar.jpg';
 import { site } from '../site.config';
 interface Props { t: Dict; }
 const { t } = Astro.props;
@@ -10,7 +12,7 @@ const { t } = Astro.props;
       <h2 id="contact-titre">{t.booking.title}</h2>
       <p class="lede">{t.booking.lede}</p>
       <p class="alt">{t.contact.preferWrite} <a href={`mailto:${site.email}`}>{site.email}</a></p>
-      <div class="me"><span class="avatar" aria-hidden="true"></span><div><strong>Alexandre Majeau</strong><span>{t.booking.role}</span></div></div>
+      <div class="me"><Image class="avatar" src={avatar} alt="" width={120} height={120} /><div><strong>Alexandre Majeau</strong><span>{t.booking.role}</span></div></div>
     </div>
     <div class="widget" data-reveal>
       <div class="w-head"><strong>{t.booking.widgetTitle}</strong><span>{t.booking.widgetTool}</span></div>
