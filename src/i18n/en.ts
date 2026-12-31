@@ -31,7 +31,6 @@ export const en: UiDict = {
   },
   "hero": {
     "seeResults": "See the results",
-    "photoCap": "Alex's photo · at work",
     "t1Title": "Google ad is live",
     "t1Sub": "“cross-country skis”",
     "t2Title": "New order",
