@@ -11,7 +11,7 @@ const { t } = Astro.props;
     <div class="book-copy" data-reveal>
       <h2 id="contact-titre">{t.booking.title}</h2>
       <p class="lede">{t.booking.lede}</p>
-      <p class="alt">{t.contact.preferWrite} <a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p class="alt">{t.contact.preferWrite}&nbsp;<a href={`mailto:${site.email}`}>{site.email}</a></p>
       <div class="me"><Image class="avatar" src={avatar} alt="" width={120} height={120} /><div><strong>Alexandre Majeau</strong><span>{t.booking.role}</span></div></div>
     </div>
     <div class="widget" data-reveal>

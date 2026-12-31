@@ -54,6 +54,8 @@
   .display { font-stretch: 125%; font-weight: 800; letter-spacing: -.02em; line-height: .98; }
   h2 { font-stretch: 118%; font-weight: 800; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.05; letter-spacing: -.02em; }
   h3 { font-stretch: 105%; font-weight: 700; font-size: 21px; line-height: 1.25; letter-spacing: -.005em; }
+  h2, h3 { text-wrap: balance; }
+  p, li, summary, figcaption { text-wrap: pretty; }
   .label { font-family: var(--f-mono); font-size: 12px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
   .sec-head { display: flex; align-items: baseline; gap: var(--s3); margin-bottom: var(--s5); }
   .sec-head .idx { font-family: var(--f-mono); font-size: 13px; font-weight: 600; color: var(--ink); border: 1.5px solid var(--ink); border-radius: var(--r-inner); padding: 2px 8px; transform: translateY(-6px); }
@@ -361,7 +363,7 @@
     .hero-inner { grid-template-columns: 1fr; gap: var(--s4); }
     .byline { display: flex; }
     .kicker { display: none; }
-    .hero h1 { font-size: clamp(36px, 10.5vw, 52px); font-stretch: 112%; }
+    .hero h1 { font-size: clamp(26px, 8.4vw, 52px); font-stretch: 112%; text-wrap: balance; }
     .lede { font-size: 17px; margin-bottom: var(--s3); }
     .ctas .btn { width: 100%; justify-content: center; }
     .scroll-cue { display: none; }
@@ -665,6 +667,7 @@
     .nav .logo-mark { display: none; }
   }
   @media (max-width: 340px) {
+    h2, #contact-titre { font-size: 26px; }
     .nav .logo-mark { display: none; }
     .nav .logo { font-size: 14px; font-stretch: 100%; }
     .nav { gap: 6px; }

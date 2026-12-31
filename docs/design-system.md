@@ -58,6 +58,8 @@ Contrastes calculés (norme : 4,5 pour le texte, 3 pour les éléments graphique
 
 Un seul h1 par page (le grand titre). Chaque section commence par un h2.
 
+**Fins de lignes** : jamais un mot seul sur la dernière ligne. `src/i18n/index.ts` garde les deux derniers mots de chaque texte ensemble, et `site.css` équilibre les titres (`text-wrap: balance`) et les paragraphes (`text-wrap: pretty`). Rien à faire en écrivant dans `site.json`.
+
 ### Espacements, rayons, mouvement
 
 - Espacements sur une grille de 8 px : `--s1` (8) à `--s8` (128). Les sections ont `var(--s7) 0` de marge haut et bas, `var(--s6) 0` sur mobile.
