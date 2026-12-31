@@ -1,0 +1,28 @@
+---
+import type { Dict } from '../i18n';
+interface Props { t: Dict; }
+const { t } = Astro.props;
+---
+<section class="clients" id="clients" aria-labelledby="clients-titre">
+  <div class="wrap">
+    <div class="sec-head" data-reveal><h2 id="clients-titre">{t.clients.title}</h2></div>
+    <div class="client-grid">
+      {t.clients.items.map((client) => (
+        <article class="svc client" data-reveal>
+          <div class="client-head"><span class="label">{client.kind}</span><h3>{client.name}</h3></div>
+          <div class="client-work">
+            <p>{t.clients.work}</p>
+            <ul>{client.services.map((service) => <li>{service}</li>)}</ul>
+          </div>
+          <div class="client-foot">
+            {client.result && <p class="client-result">{client.result}</p>}
+            {'note' in client && <p class="client-note">{client.note}</p>}
+            {client.links.map((link) => (
+              <a class="link-arrow" href={link.url} rel="noopener" target="_blank" aria-label={`${link.text} : ${client.name}`}>{link.text} <svg width="16" height="16" aria-hidden="true"><use href="#arrow"/></svg></a>
+            ))}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

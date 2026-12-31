@@ -86,7 +86,7 @@ Il est regroupé dans la section `seo` du fichier des textes. Ces réglages comp
 | Description dans Google | Le texte gris sous le titre, aussi utilisé sur Facebook et LinkedIn | 155 caractères au maximum, avec une raison de cliquer |
 | Image de partage | L'image qui apparaît quand on partage ton site | 1200 × 630 pixels, en JPG |
 | Nom, titre, description du service, région | Ce que Google comprend de ton entreprise | Court et précis |
-| Noms des 4 services | Aussi affichés dans le pied de page | Quelques mots chacun |
+| Noms des 3 services | Aussi affichés dans le pied de page | Quelques mots chacun |
 | Compétences | Les outils que tu maîtrises | Un outil par élément |
 | Description des photos | Ce que Google et les personnes aveugles « voient » | Une phrase qui décrit la photo |
 

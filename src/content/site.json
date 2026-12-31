@@ -1,28 +1,26 @@
 {
   "seo": {
-    "title_fr": "Alexandre Majeau | Consultant Google Ads et Meta Ads pour boutiques de sport en ligne",
-    "title_en": "Alexandre Majeau | Google Ads and Meta Ads Consultant for Online Sports Stores",
-    "description_fr": "Je gère la publicité Google et Facebook des boutiques de sport en ligne. Plus de ventes avec le même budget publicitaire.",
-    "description_en": "I run Google and Facebook advertising for online sports stores. More sales from the same ad budget.",
+    "title_fr": "Consultant pour boutiques en ligne | Alexandre Majeau",
+    "title_en": "Online Store Consultant | Alexandre Majeau",
+    "description_fr": "Je crée votre site, je vous fais trouver sur Google et je gère vos publicités. Une seule promesse : plus de ventes pour votre boutique en ligne.",
+    "description_en": "I build your site, get you found on Google and run your ads. One promise: more sales for your online store.",
     "image": "/images/og-image.jpg",
-    "serviceName_fr": "Alexandre Majeau, consultant Google Ads et Meta Ads",
-    "serviceName_en": "Alexandre Majeau, Google Ads and Meta Ads consultant",
-    "jobTitle_fr": "Consultant Google Ads et Meta Ads",
-    "jobTitle_en": "Google Ads and Meta Ads consultant",
-    "serviceDesc_fr": "Gestion de la publicité Google et Facebook pour les boutiques de sport en ligne.",
-    "serviceDesc_en": "Google and Facebook advertising management for online sports stores.",
+    "serviceName_fr": "Alexandre Majeau, consultant pour boutiques en ligne",
+    "serviceName_en": "Alexandre Majeau, online store consultant",
+    "jobTitle_fr": "Consultant pour boutiques en ligne",
+    "jobTitle_en": "Online store consultant",
+    "serviceDesc_fr": "Publicité payante, SEO et création de sites web et d'applications pour les boutiques en ligne.",
+    "serviceDesc_en": "Paid advertising, SEO, and website and app development for online stores.",
     "area_fr": "Québec",
     "area_en": "Quebec",
-    "catalog_fr": "Services de publicité en ligne",
-    "catalog_en": "Online advertising services",
-    "svc1_fr": "Publicité Facebook et Instagram",
-    "svc1_en": "Facebook and Instagram ads",
-    "svc2_fr": "Publicité sur la recherche Google",
-    "svc2_en": "Google Search ads",
-    "svc3_fr": "Google Shopping et Merchant Center",
-    "svc3_en": "Google Shopping and Merchant Center",
-    "svc4_fr": "Suivi des ventes et rapports",
-    "svc4_en": "Sales tracking and reporting",
+    "catalog_fr": "Services pour boutiques en ligne",
+    "catalog_en": "Services for online stores",
+    "svc1_fr": "Publicité Google, Facebook et Instagram",
+    "svc1_en": "Google, Facebook and Instagram ads",
+    "svc2_fr": "SEO pour boutiques en ligne",
+    "svc2_en": "SEO for online stores",
+    "svc3_fr": "Création de sites web et d'applications",
+    "svc3_en": "Website and app development",
     "knowsAbout": [
       {
         "fr": "Google Ads",
@@ -55,50 +53,106 @@
       {
         "fr": "Commerce électronique",
         "en": "E-commerce"
+      },
+      {
+        "fr": "Référencement naturel (SEO)",
+        "en": "Search engine optimization (SEO)"
+      },
+      {
+        "fr": "Optimisation pour les moteurs d'IA (GEO)",
+        "en": "Generative engine optimization (GEO)"
+      },
+      {
+        "fr": "Création de sites web",
+        "en": "Web development"
+      },
+      {
+        "fr": "Création d'applications",
+        "en": "App development"
       }
     ],
-    "heroPhotoAlt_fr": "Emplacement de la photo d'Alexandre Majeau",
-    "heroPhotoAlt_en": "Placeholder for a photo of Alexandre Majeau",
+    "heroPhotoAlt_fr": "Alexandre Majeau, consultant pour boutiques en ligne",
+    "heroPhotoAlt_en": "Alexandre Majeau, online store consultant",
     "aboutPhotoAlt_fr": "Emplacement d'une deuxième photo d'Alexandre Majeau",
     "aboutPhotoAlt_en": "Placeholder for a second photo of Alexandre Majeau"
   },
   "hero": {
-    "role_fr": "Consultant Google Ads et Meta Ads pour boutiques de sport en ligne",
-    "role_en": "Google Ads and Meta Ads consultant for sports stores",
-    "titleStart_fr": "Plus de ventes avec",
-    "titleStart_en": "More sales from",
-    "titleHl_fr": "le même budget",
-    "titleHl_en": "the same ad budget",
-    "titleEnd_fr": "publicitaire",
+    "role_fr": "Consultant pour boutiques en ligne : publicité, SEO et sites web",
+    "role_en": "Online store consultant: ads, SEO and websites",
+    "titleStart_fr": "Plus de ventes pour",
+    "titleStart_en": "More sales for",
+    "titleHl_fr": "votre boutique en\u00a0ligne",
+    "titleHl_en": "your online\u00a0store",
+    "titleEnd_fr": "",
     "titleEnd_en": "",
-    "lede_fr": "Je gère vos campagnes Google et Facebook, et vous voyez chaque mois ce qu'elles vous rapportent.",
-    "lede_en": "I run your Google and Facebook campaigns, and every month you see what they bring in."
+    "lede_fr": "Je crée votre site, je vous fais trouver sur Google et je gère vos publicités. Vous parlez à une seule personne.",
+    "lede_en": "I build your site, get you found on Google and run your ads. You deal with one person."
   },
   "cta": {
     "primary_fr": "Réserver un appel gratuit",
     "primary_en": "Book a free call"
   },
   "services": {
-    "title_fr": "Ce que je fais pour vous",
-    "title_en": "What I do for you",
-    "shoppingTitle_fr": "Vos produits apparaissent plusieurs fois quand un client les cherche",
-    "shoppingTitle_en": "Your products show up more than once when a customer searches for them",
-    "shoppingText_fr": "Je prépare votre catalogue dans Merchant Center avec une fiche par couleur et par grandeur.",
-    "shoppingText_en": "I set up your catalogue in Merchant Center with a listing for every colour and size.",
-    "searchTitle_fr": "Vous apparaissez quand un client cherche ce que vous vendez",
-    "searchTitle_en": "You show up when a customer searches for what you sell",
-    "searchText_fr": "Je choisis les mots-clés qui mènent à des ventes et je retire ceux qui coûtent sans rien rapporter.",
-    "searchText_en": "I choose the keywords that lead to sales and drop the ones that cost money without bringing any in.",
-    "socialTitle_fr": "De nouveaux clients découvrent votre boutique",
-    "socialTitle_en": "New customers discover your store",
-    "socialText_fr": "Je montre vos produits à des gens qui ne vous connaissent pas encore, puis je les relance jusqu'à l'achat sans les lasser.",
-    "socialText_en": "I show your products to people who don't know you yet, then follow up until they buy, without wearing them out.",
-    "trackTitle_fr": "Vous savez ce que chaque campagne vous rapporte",
-    "trackTitle_en": "You know what each campaign brings in",
-    "trackText_fr": "Je configure Google Analytics 4 et je vous envoie un rapport clair chaque mois.",
-    "trackText_en": "I set up Google Analytics 4 and send you a clear report every month.",
-    "scope_fr": "Pour votre site web ou votre image de marque, je vous réfère à des spécialistes avec qui je travaille.",
-    "scope_en": "For your website or your branding, I refer you to specialists I work with."
+    "title_fr": "Trois façons de vous faire vendre plus",
+    "title_en": "Three ways to help you sell more",
+    "items": [
+      {
+        "label_fr": "Publicité payante",
+        "label_en": "Paid advertising",
+        "title_fr": "Vos produits devant des gens prêts à acheter",
+        "title_en": "Your products in front of people ready to buy",
+        "text_fr": "Je gère vos campagnes et je garde celles qui rapportent.",
+        "text_en": "I run your campaigns and keep the ones that pay off.",
+        "points": [
+          {
+            "fr": "Google Shopping et recherche Google",
+            "en": "Google Shopping and Google Search"
+          },
+          {
+            "fr": "Facebook et Instagram",
+            "en": "Facebook and Instagram"
+          }
+        ]
+      },
+      {
+        "label_fr": "SEO",
+        "label_en": "SEO",
+        "title_fr": "Des clients vous trouvent sans payer chaque clic",
+        "title_en": "Customers find you without paying for every click",
+        "text_fr": "Je travaille vos pages et vos fiches produits pour monter dans Google.",
+        "text_en": "I work on your pages and product listings so you climb in Google.",
+        "points": [
+          {
+            "fr": "Fiches produits et catégories",
+            "en": "Product and category pages"
+          },
+          {
+            "fr": "Technique et contenu",
+            "en": "Technical work and content"
+          }
+        ]
+      },
+      {
+        "label_fr": "Sites web et applications",
+        "label_en": "Websites and apps",
+        "title_fr": "Une boutique où il est facile d'acheter",
+        "title_en": "A store that makes buying easy",
+        "text_fr": "Je conçois votre boutique en ligne, ou l'application qui lui manque.",
+        "text_en": "I build your online store, or the app it's missing.",
+        "points": [
+          {
+            "fr": "Boutiques en ligne",
+            "en": "Online stores"
+          },
+          {
+            "fr": "Applications sur mesure",
+            "en": "Custom apps"
+          }
+        ]
+      }
+    ],
+    "scope_fr": "Dans chaque mandat, vous recevez un rapport clair : ce que vous avez payé et ce que ça vous a rapporté.",
+    "scope_en": "Every engagement comes with a clear report: what you paid and what it brought in."
   },
   "results": {
     "label_fr": "Primeau Vélo, détaillant de vélos · 2023 à 2026",
@@ -112,27 +166,152 @@
     "after1_en": "",
     "bib1_fr": "de ventes pour chaque dollar investi sur Google Ads",
     "bib1_en": "in sales for every dollar spent on Google Ads",
-    "bib1Plain_fr": "Plus de 10 $ chaque année depuis 2024.",
-    "bib1Plain_en": "Over $10 every year since 2024.",
-    "num2": 514,
+    "bib1Plain_fr": "En moyenne, d'octobre 2024 à décembre 2026.",
+    "bib1Plain_en": "On average, from October 2024 to December 2026.",
+    "num2": 541,
     "before2_fr": "+",
     "before2_en": "+",
     "after2_fr": " %",
     "after2_en": "%",
     "bib2_fr": "de rendement sur la publicité Facebook",
     "bib2_en": "return on Facebook advertising",
-    "bib2Plain_fr": "Chaque dollar investi rapporte maintenant 3,01 $, contre 0,49 $ en 2023.",
-    "bib2Plain_en": "Every dollar invested now brings in $3.01, up from $0.49 in 2023.",
-    "note_fr": "Ces résultats viennent des quatre services décrits plus haut.",
-    "note_en": "These results come from the four services described above.",
-    "quote_fr": "[Citation d'un gestionnaire de Primeau Vélo sur le travail d'Alex]",
-    "quote_en": "[Quote from a Primeau Vélo manager about Alex's work]",
-    "quoteName_fr": "[Prénom Nom]",
-    "quoteName_en": "[First Last]",
-    "quoteRole_fr": "[titre], Primeau Vélo",
-    "quoteRole_en": "[title], Primeau Vélo",
+    "bib2Plain_fr": "Chaque dollar investi a rapporté 3,16 $ de ventes en 2025-26, contre 0,49 $ en 2023-24.",
+    "bib2Plain_en": "Every dollar invested brought in $3.16 in sales in 2025-26, up from $0.49 in 2023-24.",
+    "source_fr": "Ventes en ligne mesurées dans Google Analytics 4. Années financières du 1er octobre au 30 septembre.",
+    "source_en": "Online sales measured in Google Analytics 4. Fiscal years run October 1 to September 30.",
+    "note_fr": "Ces résultats viennent de mes campagnes Google et Facebook.",
+    "note_en": "These results come from my Google and Facebook campaigns.",
+    "quote_fr": "",
+    "quote_en": "",
+    "quoteName_fr": "",
+    "quoteName_en": "",
+    "quoteRole_fr": "",
+    "quoteRole_en": "",
     "panelCta_fr": "Et si c'était votre boutique?",
     "panelCta_en": "What if it were your store?"
+  },
+  "clients": {
+    "title_fr": "Mes clients",
+    "title_en": "My clients",
+    "work_fr": "Mon travail",
+    "work_en": "My work",
+    "items": [
+      {
+        "name": "Primeau Vélo",
+        "kind_fr": "Détaillant de vélos, 8 magasins",
+        "kind_en": "Bike retailer, 8 stores",
+        "services": [
+          {
+            "fr": "Campagnes Google : Shopping, recherche et Performance Max",
+            "en": "Google campaigns: Shopping, Search and Performance Max"
+          },
+          {
+            "fr": "Campagnes Facebook de notoriété",
+            "en": "Facebook awareness campaigns"
+          },
+          {
+            "fr": "Fiches produits dans Google, avec l'inventaire des magasins",
+            "en": "Product listings on Google, with in-store inventory"
+          },
+          {
+            "fr": "Menu et catégories du site, avec leur SEO",
+            "en": "Site menu and categories, including their SEO"
+          },
+          {
+            "fr": "Application qui génère des guides pour le blogue",
+            "en": "App that generates guides for the blog"
+          }
+        ],
+        "result_fr": "10 $ de ventes pour chaque dollar investi sur Google Ads",
+        "result_en": "$10 in sales for every dollar spent on Google Ads",
+        "note_fr": "Employé de mai 2023 à décembre 2026, consultant depuis janvier 2027",
+        "note_en": "Employee from May 2023 to December 2026, consultant since January 2027",
+        "links": [
+          {
+            "text_fr": "Voir le site",
+            "text_en": "View the site",
+            "url": "https://www.primeauvelo.com/"
+          },
+          {
+            "text_fr": "Lire un exemple de guide",
+            "text_en": "Read a sample guide (French)",
+            "url": "https://www.primeauvelo.com/fr_ca/blog/post/guide-des-bases-dentrainement-nos-11-principaux-modeles-leurs-avantages-et-leur-installation"
+          }
+        ]
+      },
+      {
+        "name": "AmonYoga",
+        "kind_fr": "Cours de yoga, Blainville",
+        "kind_en": "Yoga classes, Blainville",
+        "services": [
+          {
+            "fr": "Création du site web",
+            "en": "Website development"
+          },
+          {
+            "fr": "Campagnes Facebook",
+            "en": "Facebook campaigns"
+          },
+          {
+            "fr": "Campagnes sur la recherche Google",
+            "en": "Google Search campaigns"
+          }
+        ],
+        "result_fr": "",
+        "result_en": "",
+        "links": [
+          {
+            "text_fr": "Voir le site",
+            "text_en": "View the site",
+            "url": "https://amonyoga.ca/"
+          }
+        ]
+      },
+      {
+        "name": "FouKi",
+        "kind_fr": "Rappeur, Montréal",
+        "kind_en": "Rapper, Montreal",
+        "services": [
+          {
+            "fr": "Gestion du site web",
+            "en": "Website management"
+          }
+        ],
+        "result_fr": "",
+        "result_en": "",
+        "links": [
+          {
+            "text_fr": "Voir le site",
+            "text_en": "View the site",
+            "url": "https://fouki.ca/"
+          }
+        ]
+      },
+      {
+        "name": "Oblivion Studios",
+        "kind_fr": "Vêtements streetwear",
+        "kind_en": "Streetwear brand",
+        "services": [
+          {
+            "fr": "Création du site web",
+            "en": "Website development"
+          },
+          {
+            "fr": "Images et vidéos marketing créées avec l'IA",
+            "en": "Marketing images and videos made with AI"
+          }
+        ],
+        "result_fr": "",
+        "result_en": "",
+        "links": [
+          {
+            "text_fr": "Voir le site",
+            "text_en": "View the site",
+            "url": "https://oblivionstudios.lovable.app/"
+          }
+        ]
+      }
+    ]
   },
   "jargon": {
     "title_fr": "ROI, ROAS, CPA, CPM… C'est du chinois pour vous?",
@@ -155,68 +334,66 @@
       {
         "when_fr": "Semaine 1",
         "when_en": "Week 1",
-        "title_fr": "Audit de vos comptes",
-        "title_en": "Account audit",
-        "text_fr": "Vous recevez la liste des dépenses qui ne génèrent pas de ventes.",
-        "text_en": "You get a list of the spending that isn't generating sales."
+        "title_fr": "Audit de votre boutique",
+        "title_en": "Store audit",
+        "text_fr": "Je regarde votre site, votre place dans Google et vos publicités. Vous recevez la liste de ce qui freine vos ventes.",
+        "text_en": "I look at your site, your Google rankings and your ads. You get a list of what's holding back your sales."
       },
       {
         "when_fr": "Semaines 2 et 3",
         "when_en": "Weeks 2 and 3",
         "title_fr": "Plan et lancement",
         "title_en": "Plan and launch",
-        "text_fr": "Vous approuvez le plan, puis je lance les campagnes.",
-        "text_en": "You approve the plan, then I launch the campaigns."
+        "text_fr": "Vous approuvez le plan, puis je commence le travail.",
+        "text_en": "You approve the plan, then I get to work."
       },
       {
         "when_fr": "Chaque mois",
         "when_en": "Every month",
         "title_fr": "Suivi et rapport",
         "title_en": "Tracking and reporting",
-        "text_fr": "J'ajuste les campagnes chaque semaine et vous recevez un rapport à la fin du mois.",
-        "text_en": "I adjust the campaigns every week and you get a report at the end of the month."
+        "text_fr": "J'ajuste le travail selon vos ventes et vous recevez un rapport à la fin du mois.",
+        "text_en": "I adjust the work based on your sales and you get a report at the end of the month."
       }
     ]
   },
   "about": {
     "title_fr": "Pourquoi travailler avec moi",
     "title_en": "Why work with me",
+    "intro_fr": "Je suis Alexandre Majeau, consultant pour boutiques en ligne à Mirabel, au Québec. J'aide les détaillants à vendre plus grâce à la publicité payante, au SEO et à leur site web.",
+    "intro_en": "I'm Alexandre Majeau, an online store consultant based in Mirabel, Quebec. I help retailers sell more through paid advertising, SEO and their website.",
     "reasons": [
       {
         "title_fr": "Je connais le commerce en ligne de l'intérieur",
         "title_en": "I know e-commerce from the inside",
-        "text_fr": "J'ai géré pendant plus de trois ans la publicité et les fiches produits d'un détaillant en ligne. Je tiens compte de vos marges et de vos stocks dans chaque campagne.",
-        "text_en": "For more than three years, I ran the advertising and product listings of an online retailer. I factor your margins and inventory into every campaign."
+        "text_fr": "J'ai travaillé pendant plus de trois ans à la publicité et aux fiches produits d'un détaillant en ligne.",
+        "text_en": "For more than three years, I worked on the advertising and product listings of an online retailer."
       },
       {
         "title_fr": "Vous traitez directement avec moi",
         "title_en": "You deal with me directly",
-        "text_fr": "La personne qui répond à vos courriels est celle qui gère vos campagnes.",
-        "text_en": "The person answering your emails is the one running your campaigns."
+        "text_fr": "La personne qui répond à vos courriels est celle qui fait le travail.",
+        "text_en": "The person answering your emails is the one doing the work."
       },
       {
         "title_fr": "Je travaille en français et en anglais",
         "title_en": "I work in English and French",
-        "text_fr": "Vos campagnes peuvent rejoindre vos clients partout au Canada.",
-        "text_en": "Your campaigns can reach customers anywhere in Canada."
+        "text_fr": "Votre site et vos campagnes peuvent rejoindre vos clients partout au Canada.",
+        "text_en": "Your site and your campaigns can reach customers anywhere in Canada."
       }
-    ],
-    "fact1_fr": "Spécialiste en publicité et en référencement depuis 2024, coordonnateur du contenu e-commerce de 2023 à 2024",
-    "fact1_en": "Advertising and search specialist since 2024, e-commerce content coordinator from 2023 to 2024",
-    "fact2_fr": "AEC en coordination de commerce électronique, Cégep de l'Outaouais",
-    "fact2_en": "College certificate (AEC) in e-commerce coordination, Cégep de l'Outaouais"
+    ]
   },
   "booking": {
-    "title_fr": "30 minutes pour voir ce que votre publicité pourrait rapporter",
-    "title_en": "30 minutes to see what your advertising could bring in",
+    "title_fr": "30 minutes pour voir comment vendre plus en ligne",
+    "title_en": "30 minutes to see how you can sell more online",
     "lede_fr": "L'appel est gratuit et sans engagement. Avant, je regarde votre boutique en ligne pour arriver avec des questions précises. Si je ne peux pas vous aider, je vous le dis.",
     "lede_en": "The call is free, with no commitment. Beforehand, I look at your online store so I come with specific questions. If I can't help you, I'll tell you.",
-    "role_fr": "Consultant Google Ads et Meta Ads, Blainville",
-    "role_en": "Google Ads and Meta Ads consultant, Blainville"
+    "role_fr": "Consultant pour boutiques en ligne, Mirabel",
+    "role_en": "Online store consultant, Mirabel"
   },
   "footer": {
-    "about_fr": "Consultant Google Ads et Meta Ads pour les boutiques de sport en ligne. Basé à Blainville, sur la Rive-Nord de Montréal.",
-    "about_en": "Google Ads and Meta Ads consultant for online sports stores. Based in Blainville, on Montreal's North Shore."
+    "about_fr": "Consultant pour boutiques en ligne : publicité, SEO et sites web. Basé à Mirabel, sur la Rive-Nord de Montréal.",
+    "about_en": "Online store consultant: ads, SEO and websites. Based in Mirabel, on Montreal's North Shore."
   },
   "faq": {
     "title_fr": "Questions fréquentes",
@@ -227,20 +404,38 @@
       {
         "q_fr": "Combien coûtent vos services?",
         "q_en": "How much do your services cost?",
-        "a_fr": "Mes mandats commencent à [X] $ par mois. Le prix dépend du nombre de plateformes et de la taille de votre catalogue. Le budget publicitaire est payé directement à Google et à Meta.",
-        "a_en": "My engagements start at $[X] per month. The price depends on the number of platforms and the size of your catalogue. Your ad budget is paid directly to Google and Meta."
+        "a_fr": "Mes mandats de publicité et de SEO commencent à 1 000 $ par mois. Le prix dépend des services choisis et de la taille de votre catalogue. Les sites web et les applications sont facturés par projet, selon une soumission. Pour la publicité, vous payez votre budget directement à Google et à Meta.",
+        "a_en": "My advertising and SEO engagements start at $1,000 per month. The price depends on the services you choose and the size of your catalogue. Websites and apps are billed per project, based on a quote. For advertising, you pay your budget directly to Google and Meta."
       },
       {
         "q_fr": "Quel budget publicitaire faut-il au minimum?",
         "q_en": "What's the minimum ad budget?",
-        "a_fr": "Je recommande au moins [X] $ par mois. Avec moins, les plateformes n'ont pas assez de données pour bien diffuser vos publicités.",
-        "a_en": "I recommend at least $[X] per month. With less, the platforms don't have enough data to deliver your ads well."
+        "a_fr": "Je recommande au moins 500 $ par mois. Avec moins, les plateformes n'ont pas assez de données pour bien diffuser vos publicités.",
+        "a_en": "I recommend at least $500 per month. With less, the platforms don't have enough data to deliver your ads well."
       },
       {
         "q_fr": "Combien de temps avant de voir des résultats?",
         "q_en": "How long before I see results?",
-        "a_fr": "Les premiers ajustements donnent souvent des résultats en quelques semaines. Une stratégie complète prend de deux à trois mois à mettre au point.",
-        "a_en": "The first adjustments often show results within a few weeks. A complete strategy takes two to three months to fine-tune."
+        "a_fr": "En publicité, les premiers ajustements donnent souvent des résultats en quelques semaines, et une stratégie complète prend de deux à trois mois à mettre au point. Le SEO demande plus de temps : comptez plusieurs mois.",
+        "a_en": "With advertising, the first adjustments often show results within a few weeks, and a complete strategy takes two to three months to fine-tune. SEO takes longer: plan on several months."
+      },
+      {
+        "q_fr": "Que comprend votre travail en SEO?",
+        "q_en": "What does your SEO work include?",
+        "a_fr": "J'organise vos catégories, j'améliore vos fiches produits et j'écris les titres et descriptions affichés dans Google. Je crée aussi des guides qui répondent aux questions de vos clients.",
+        "a_en": "I organize your categories, improve your product pages, and write the titles and descriptions shown on Google. I also create guides that answer your customers' questions."
+      },
+      {
+        "q_fr": "Quelle est la différence entre le SEO et le GEO?",
+        "q_en": "What's the difference between SEO and GEO?",
+        "a_fr": "Le SEO aide votre boutique à apparaître dans les résultats de Google. Le GEO aide des outils comme ChatGPT, Perplexity et Gemini à trouver vos pages et à les citer dans leurs réponses. Les deux ont la même base : des pages claires, utiles et à jour.",
+        "a_en": "SEO helps your store appear in Google's results. GEO helps tools like ChatGPT, Perplexity and Gemini find your pages and cite them in their answers. Both share the same foundation: clear, useful, up-to-date pages."
+      },
+      {
+        "q_fr": "Comment faire citer ma boutique par les outils d'IA?",
+        "q_en": "How can I get AI tools to cite my store?",
+        "a_fr": "Personne ne peut garantir une citation. Vous augmentez vos chances avec des pages qui répondent directement aux questions de vos clients, des fiches produits complètes et des mentions de votre marque sur d'autres sites fiables.",
+        "a_en": "Nobody can guarantee a citation. You improve your odds with pages that answer your customers' questions directly, complete product pages, and mentions of your brand on other trusted sites."
       },
       {
         "q_fr": "Travaillez-vous avec Shopify, WooCommerce ou Magento?",
@@ -257,8 +452,8 @@
       {
         "q_fr": "Travaillez-vous seulement avec des boutiques de sport?",
         "q_en": "Do you only work with sports stores?",
-        "a_fr": "C'est dans ce domaine que j'ai le plus d'expérience. Si votre boutique vend autre chose, écrivez-moi et je vous dirai si je peux vous aider.",
-        "a_en": "That's where I have the most experience. If your store sells something else, email me and I'll tell you whether I can help."
+        "a_fr": "Non, je travaille avec tous les types de boutiques en ligne. Le sport est le domaine où j'ai le plus d'expérience.",
+        "a_en": "No, I work with all kinds of online stores. Sports is where I have the most experience."
       }
     ]
   }

@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { type Lang, dictionaries, paths } from '../i18n';
 import { site } from '../site.config';
+import portrait from '../assets/alexandre-majeau-portrait.jpg';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -11,23 +12,27 @@ const url = (p: string) => new URL(p, base).href;
 const canonical = url(paths[lang]);
 const ogImage = url(t.seo.image);
 const home = url('/');
+const photo = url(portrait.src);
+// Les espaces insécables servent à l'affichage : texte simple dans les données Google.
+const plain = (s: string) => s.replace(/\u00a0/g, ' ');
 
 // Données structurées (Person, ProfessionalService, WebSite, WebPage, FAQPage).
-const svcAnchors = ['etape-social', 'etape-recherche', 'etape-shopping', 'etape-suivi'];
-const svcNames = [t.seo.svc1, t.seo.svc2, t.seo.svc3, t.seo.svc4];
+const svcAnchors = ['service-publicite', 'service-seo', 'service-sites'];
+const svcNames = [t.seo.svc1, t.seo.svc2, t.seo.svc3];
 const jsonld = {
   '@context': 'https://schema.org',
   '@graph': [
     {
       '@type': 'Person', '@id': `${home}#alexandre`, name: 'Alexandre Majeau', jobTitle: t.seo.jobTitle, url: home,
-      address: { '@type': 'PostalAddress', addressLocality: 'Blainville', addressRegion: 'QC', addressCountry: 'CA' },
+      description: plain(t.about.intro), image: photo, email: site.email,
+      address: { '@type': 'PostalAddress', addressLocality: 'Mirabel', addressRegion: 'QC', addressCountry: 'CA' },
       alumniOf: { '@type': 'EducationalOrganization', name: "Cégep de l'Outaouais" },
       knowsLanguage: ['fr-CA', 'en-CA'], knowsAbout: t.seo.knowsAbout, sameAs: [site.linkedin],
     },
     {
       '@type': 'ProfessionalService', '@id': `${canonical}#service`, name: t.seo.serviceName, description: t.seo.serviceDesc,
-      url: canonical, founder: { '@id': `${home}#alexandre` },
-      address: { '@type': 'PostalAddress', addressLocality: 'Blainville', addressRegion: 'QC', addressCountry: 'CA' },
+      url: canonical, image: ogImage, email: site.email, founder: { '@id': `${home}#alexandre` },
+      address: { '@type': 'PostalAddress', addressLocality: 'Mirabel', addressRegion: 'QC', addressCountry: 'CA' },
       areaServed: { '@type': 'AdministrativeArea', name: t.seo.area }, availableLanguage: ['fr', 'en'],
       hasOfferCatalog: {
         '@type': 'OfferCatalog', name: t.seo.catalog,
@@ -38,7 +43,7 @@ const jsonld = {
     { '@type': 'WebPage', '@id': `${canonical}#page`, url: canonical, isPartOf: { '@id': `${canonical}#site` }, about: { '@id': `${canonical}#service` }, inLanguage: t.meta.lang, name: t.seo.title },
     {
       '@type': 'FAQPage', '@id': `${canonical}#faq`,
-      mainEntity: t.faq.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      mainEntity: t.faq.items.map((f) => ({ '@type': 'Question', name: plain(f.q), acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } })),
     },
   ],
 };

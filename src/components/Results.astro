@@ -22,11 +22,14 @@ const { t } = Astro.props;
           <p class="plain">{t.results.bib2Plain}</p>
         </div>
       </div>
+      <p class="res-source">{t.results.source}</p>
       <p class="res-note">{t.results.note}</p>
-      <figure class="quote">
-        <blockquote><p><Fragment set:html={t.results.quoteOpen} />{t.results.quote}<Fragment set:html={t.results.quoteClose} /></p></blockquote>
-        <figcaption><span class="q-avatar" aria-hidden="true"></span><span><strong>{t.results.quoteName}</strong>{t.results.quoteRole}</span></figcaption>
-      </figure>
+      {t.results.quote && (
+        <figure class="quote">
+          <blockquote><p><Fragment set:html={t.results.quoteOpen} />{t.results.quote}<Fragment set:html={t.results.quoteClose} /></p></blockquote>
+          <figcaption><span class="q-avatar" aria-hidden="true"></span><span><strong>{t.results.quoteName}</strong>{t.results.quoteRole}</span></figcaption>
+        </figure>
+      )}
       <p class="panel-cta">{t.results.panelCta}</p>
       <a class="btn btn-hi" href="#contact">{t.cta.primary} <svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>

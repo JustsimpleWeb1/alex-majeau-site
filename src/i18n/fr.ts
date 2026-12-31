@@ -30,7 +30,6 @@ export const fr = {
   },
   "hero": {
     "seeResults": "Voir les résultats",
-    "photoCap": "Photo d'Alex · portrait au travail",
     "t1Title": "Annonce Google en ligne",
     "t1Sub": "« skis de fond »",
     "t2Title": "Nouvelle commande",
@@ -45,20 +44,12 @@ export const fr = {
     "youTag": "Vous",
     "shoe": "Soulier de course",
     "size": "Pointure",
-    "otherStore": "Autre boutique",
-    "query": "bâton de hockey composite",
-    "sponsored": "Commandité",
-    "adUrl": "· votre-boutique.ca",
-    "adTitle": "Bâtons de hockey composites | Votre boutique",
-    "adDesc": "Essai en boutique et livraison partout au Québec. Voyez les modèles en stock.",
-    "searchLabel": "Recherche Google",
     "yourStore": "Votre boutique",
-    "postCollection": "Collection plein air",
-    "postShop": "Magasiner",
-    "socialLabel": "Facebook et Instagram",
-    "chartLabel": "Ventes venant de la publicité",
-    "chartPeriod": "6 mois",
-    "trackLabel": "Suivi des ventes"
+    "query": "souliers de trail",
+    "hit": "Souliers de trail en stock",
+    "product": "Soulier de trail",
+    "inStock": "En stock",
+    "addToCart": "Ajouter au panier"
   },
   "results": {
     "quoteOpen": "«&nbsp;",
@@ -106,7 +97,6 @@ export const fr = {
   },
   "about": {
     "photoCap": "Photo d'Alex · en contexte sport",
-    "eduLabel": "Formation",
     "linkedin": "Voir mon profil LinkedIn"
   },
   "booking": {
@@ -152,7 +142,7 @@ export const fr = {
   "footer": {
     "navLabel": "Pied de page",
     "siteHeading": "Le site",
-    "city": "Blainville, Québec",
+    "city": "Mirabel, Québec",
     "langs": "Service en français et en anglais",
     "rights": "Tous droits réservés.",
     "cookies": "Gestion des témoins",

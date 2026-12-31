@@ -50,15 +50,17 @@ Presque tout se fait dans **`src/content/site.json`**, un seul fichier bilingue 
 
 | Alex veut changer | Où |
 |---|---|
-| Un texte de la page | La section correspondante de `site.json` : `hero`, `services`, `results`, `jargon`, `method`, `about`, `booking`, `footer`, `faq` |
+| Un texte de la page | La section correspondante de `site.json` : `hero`, `services` (une carte par élément de `services.items`), `results`, `jargon`, `method`, `about`, `booking`, `footer`, `faq` |
 | Le bouton principal | `cta.primary` |
 | Une question fréquente (ajouter, retirer, réordonner) | `faq.items` |
+| Un client (ajouter, retirer, réordonner) | `clients.items` (`name`, `kind`, `services`, `result` et `note` facultatifs, `links`) |
 | Une étape de la méthode | `method.steps` (`when`, `title`, `text`) |
+| La phrase de présentation (affichée et lue par Google) | `about.intro` |
 | Une raison « Pourquoi travailler avec moi » | `about.reasons` (`title`, `text`) |
 | Un chiffre des résultats | `results.num1` / `num2` (nombre entier), avec `before` et `after` pour le format par langue (`+` et `%`, ou `10 $` en français et `$10` en anglais) |
-| La citation | `results.quote`, `quoteName`, `quoteRole` |
+| La citation | `results.quote`, `quoteName`, `quoteRole` (bloc masqué tant que `quote` est vide) |
 | Le titre ou la description Google | `seo.title` (60 caractères au maximum), `seo.description` (155 au maximum) |
-| Ce que Google comprend de lui | `seo` : `serviceName`, `jobTitle`, `serviceDesc`, `area`, `catalog`, `svc1` à `svc4`, `knowsAbout` |
+| Ce que Google comprend de lui | `seo` : `serviceName`, `jobTitle`, `serviceDesc`, `area`, `catalog`, `svc1` à `svc3`, `knowsAbout` |
 | La description des photos | `seo.heroPhotoAlt`, `seo.aboutPhotoAlt` |
 | L'image de partage | Remplacer `public/images/og-image.jpg` (JPG, 1200 × 630) |
 
