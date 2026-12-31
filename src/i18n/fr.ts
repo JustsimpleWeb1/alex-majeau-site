@@ -142,7 +142,7 @@ export const fr = {
   "footer": {
     "navLabel": "Pied de page",
     "siteHeading": "Le site",
-    "city": "Blainville, Québec",
+    "city": "Mirabel, Québec",
     "langs": "Service en français et en anglais",
     "rights": "Tous droits réservés.",
     "cookies": "Gestion des témoins",

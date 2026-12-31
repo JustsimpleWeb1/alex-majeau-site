@@ -143,7 +143,7 @@ export const en: UiDict = {
   "footer": {
     "navLabel": "Footer",
     "siteHeading": "Site",
-    "city": "Blainville, Quebec",
+    "city": "Mirabel, Quebec",
     "langs": "Service in English and French",
     "rights": "All rights reserved.",
     "cookies": "Cookie settings",

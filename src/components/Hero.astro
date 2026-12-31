@@ -23,7 +23,7 @@ const { t } = Astro.props;
       <figure class="shot has-photo hero-photo">
         <Image src={portrait} alt={t.seo.heroPhotoAlt} widths={[480, 720, 900]} sizes="(max-width: 960px) 100vw, 480px" loading="eager" fetchpriority="high" />
         <span class="vf tl"></span><span class="vf tr"></span><span class="vf bl"></span><span class="vf br"></span>
-        <span class="tag">Blainville, QC</span>
+        <span class="tag">Mirabel, QC</span>
       </figure>
       <div class="toast t1" aria-hidden="true"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><span><strong>{t.hero.t1Title}</strong><span class="s">{t.hero.t1Sub}</span></span></div>
       <div class="toast t2" aria-hidden="true"><span class="ic hi"><svg viewBox="0 0 64 40"><use href="#shoe"/></svg></span><span><strong>{t.hero.t2Title} <i class="live"></i></strong><span class="s">{t.hero.t2Sub}</span></span></div>
