@@ -360,8 +360,8 @@
       {
         "title_fr": "Je connais le commerce en ligne de l'intérieur",
         "title_en": "I know e-commerce from the inside",
-        "text_fr": "J'ai travaillé pendant plus de trois ans à la publicité et aux fiches produits d'un détaillant en ligne. Je tiens compte de vos marges et de vos stocks dans chaque mandat.",
-        "text_en": "For more than three years, I worked on the advertising and product listings of an online retailer. I factor your margins and inventory into every project."
+        "text_fr": "J'ai travaillé pendant plus de trois ans à la publicité et aux fiches produits d'un détaillant en ligne.",
+        "text_en": "For more than three years, I worked on the advertising and product listings of an online retailer."
       },
       {
         "title_fr": "Vous traitez directement avec moi",
@@ -375,11 +375,7 @@
         "text_fr": "Votre site et vos campagnes peuvent rejoindre vos clients partout au Canada.",
         "text_en": "Your site and your campaigns can reach customers anywhere in Canada."
       }
-    ],
-    "fact1_fr": "Consultant depuis janvier 2027. Avant, spécialiste en publicité et en référencement de 2024 à 2026, et coordonnateur du contenu e-commerce de 2023 à 2024",
-    "fact1_en": "Consultant since January 2027. Previously advertising and search specialist from 2024 to 2026, and e-commerce content coordinator from 2023 to 2024",
-    "fact2_fr": "AEC en coordination de commerce électronique, Cégep de l'Outaouais",
-    "fact2_en": "College certificate (AEC) in e-commerce coordination, Cégep de l'Outaouais"
+    ]
   },
   "booking": {
     "title_fr": "30 minutes pour voir comment vendre plus en ligne",

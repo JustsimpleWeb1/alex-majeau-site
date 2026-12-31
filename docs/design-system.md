@@ -84,7 +84,6 @@ Inventorier ici avant de créer. Réutiliser par défaut. Un nouveau composant s
 | Panneau sombre | `.panel .on-dark` | Résultats | Chiffres, citation |
 | Étapes | `.steps` | Méthode | `method.steps` (liste) |
 | Raisons | `.reasons` | À propos | `about.reasons` (liste) |
-| Faits | `.facts` | À propos | `fact1`, `fact2` |
 | Question fréquente | `details` dans `.faq` | FAQ | `faq.items` (liste) |
 | Emplacement photo | `.shot`, avec `.has-photo` quand la photo est en place (fond clair, image recadrée) | Haut de page, À propos | Description dans `seo` |
 

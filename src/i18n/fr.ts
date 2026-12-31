@@ -97,7 +97,6 @@ export const fr = {
   },
   "about": {
     "photoCap": "Photo d'Alex · en contexte sport",
-    "eduLabel": "Formation",
     "linkedin": "Voir mon profil LinkedIn"
   },
   "booking": {

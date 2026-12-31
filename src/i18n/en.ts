@@ -98,7 +98,6 @@ export const en: UiDict = {
   },
   "about": {
     "photoCap": "Alex's photo · sports setting",
-    "eduLabel": "Education",
     "linkedin": "View my LinkedIn profile"
   },
   "booking": {
