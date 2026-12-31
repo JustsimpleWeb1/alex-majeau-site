@@ -184,6 +184,127 @@
     "panelCta_fr": "Et si c'était votre boutique?",
     "panelCta_en": "What if it were your store?"
   },
+  "clients": {
+    "title_fr": "Mes clients",
+    "title_en": "My clients",
+    "work_fr": "Mon travail",
+    "work_en": "My work",
+    "items": [
+      {
+        "name": "Primeau Vélo",
+        "kind_fr": "Détaillant de vélos, 8 magasins",
+        "kind_en": "Bike retailer, 8 stores",
+        "services": [
+          {
+            "fr": "Campagnes Google : Shopping, recherche et Performance Max",
+            "en": "Google campaigns: Shopping, Search and Performance Max"
+          },
+          {
+            "fr": "Campagnes Facebook de notoriété",
+            "en": "Facebook awareness campaigns"
+          },
+          {
+            "fr": "Fiches produits dans Google, avec l'inventaire des magasins",
+            "en": "Product listings on Google, with in-store inventory"
+          },
+          {
+            "fr": "Menu et catégories du site, avec leur SEO",
+            "en": "Site menu and categories, including their SEO"
+          },
+          {
+            "fr": "Application qui génère des guides pour le blogue",
+            "en": "App that generates guides for the blog"
+          }
+        ],
+        "result_fr": "10 $ de ventes pour chaque dollar investi sur Google Ads",
+        "result_en": "$10 in sales for every dollar spent on Google Ads",
+        "links": [
+          {
+            "text_fr": "Voir le site",
+            "text_en": "View the site",
+            "url": "https://www.primeauvelo.com/"
+          },
+          {
+            "text_fr": "Lire un exemple de guide",
+            "text_en": "Read a sample guide (French)",
+            "url": "https://www.primeauvelo.com/fr_ca/blog/post/guide-des-bases-dentrainement-nos-11-principaux-modeles-leurs-avantages-et-leur-installation"
+          }
+        ]
+      },
+      {
+        "name": "AmonYoga",
+        "kind_fr": "Cours de yoga, Blainville",
+        "kind_en": "Yoga classes, Blainville",
+        "services": [
+          {
+            "fr": "Création du site web",
+            "en": "Website development"
+          },
+          {
+            "fr": "Campagnes Facebook",
+            "en": "Facebook campaigns"
+          },
+          {
+            "fr": "Campagnes sur la recherche Google",
+            "en": "Google Search campaigns"
+          }
+        ],
+        "result_fr": "",
+        "result_en": "",
+        "links": [
+          {
+            "text_fr": "Voir le site",
+            "text_en": "View the site",
+            "url": "https://amonyoga.ca/"
+          }
+        ]
+      },
+      {
+        "name": "FouKi",
+        "kind_fr": "Rappeur, Montréal",
+        "kind_en": "Rapper, Montreal",
+        "services": [
+          {
+            "fr": "Gestion du site web",
+            "en": "Website management"
+          }
+        ],
+        "result_fr": "",
+        "result_en": "",
+        "links": [
+          {
+            "text_fr": "Voir le site",
+            "text_en": "View the site",
+            "url": "https://fouki.ca/"
+          }
+        ]
+      },
+      {
+        "name": "Oblivion Studios",
+        "kind_fr": "Vêtements streetwear",
+        "kind_en": "Streetwear brand",
+        "services": [
+          {
+            "fr": "Création du site web",
+            "en": "Website development"
+          },
+          {
+            "fr": "Images et vidéos marketing créées avec l'IA",
+            "en": "Marketing images and videos made with AI"
+          }
+        ],
+        "result_fr": "",
+        "result_en": "",
+        "links": [
+          {
+            "text_fr": "Voir le site",
+            "text_en": "View the site",
+            "url": "https://oblivionstudios.lovable.app/"
+          }
+        ]
+      }
+    ]
+  },
   "jargon": {
     "title_fr": "ROI, ROAS, CPA, CPM… C'est du chinois pour vous?",
     "title_en": "ROI, ROAS, CPA, CPM… All Greek to you?",

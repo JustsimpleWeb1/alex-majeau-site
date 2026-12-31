@@ -193,6 +193,20 @@
   .quote .q-avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--carbon-2); border: 2px solid var(--hivis); flex: none; }
   .panel .btn { margin-top: var(--s5); position: relative; z-index: 1; }
 
+  /* Mes clients */
+  .clients { padding: var(--s7) 0; background: var(--paper-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .client-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); }
+  .client { display: flex; flex-direction: column; min-width: 0; }
+  .client-head, .client-work, .client-foot { padding: var(--s3); }
+  .client-head { background: var(--paper); border-bottom: 1px solid var(--line); }
+  .client-head h3 { margin-top: var(--s1); }
+  .client-work { flex: 1; }
+  .client-work p { font-size: 16px; font-weight: 700; margin-bottom: var(--s1); }
+  .client-work ul { list-style: none; }
+  .client-work li { font-size: 16px; color: var(--ink-2); padding: var(--s1) 0; border-top: 1px solid var(--line); }
+  .client-foot { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); border-top: 1px solid var(--line); }
+  .client-result { flex-basis: 100%; font-weight: 700; line-height: 1.35; }
+
   /* 4. Méthode */
   .method { padding: var(--s7) 0; background: var(--paper-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .method-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: var(--s7); align-items: start; }
@@ -358,7 +372,7 @@
     .scroll-cue { display: none; }
     .services, .results, .method, .about, .faq { padding: var(--s6) 0; }
     .sec-head { margin-bottom: var(--s4); gap: var(--s2); }
-    .svc-trio { grid-template-columns: 1fr; }
+    .svc-trio, .client-grid { grid-template-columns: 1fr; }
     .svc-vis { height: 170px; }
     .svc-body { padding: var(--s3); }
     .scope { margin-top: var(--s4); }
@@ -593,7 +607,7 @@
     .hero { padding: 40px 0 var(--s6); }
     .hero-inner { gap: var(--s5); }
     .ctas { gap: 12px; }
-    .services, .results, .jargon, .method, .about, .faq { padding: 80px 0; }
+    .services, .results, .clients, .jargon, .method, .about, .faq { padding: 80px 0; }
     .booking-sec { padding-top: 80px; padding-bottom: 80px; }
     .sec-head { margin-bottom: 40px; }
     .svc-vis { height: 220px; }

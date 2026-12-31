@@ -80,6 +80,7 @@ Inventorier ici avant de créer. Réutiliser par défaut. Un nouveau composant s
 | Lien fléché | `.link-arrow` | À propos | : |
 | Carte de service | `.svc` dans `.svc-trio` (trois colonnes, une sur mobile) | Services | `services.items` : étiquette, titre, texte et points des 3 services |
 | Maquettes de service | `.ui-shop`, `.ui-serp`, `.ui-store` | Publicité, SEO, sites web | Étiquettes dans `src/i18n` |
+| Carte de client | `.svc .client` dans `.client-grid` (deux colonnes, une sur mobile) | Mes clients | `clients.items` : nom, activité, services, résultat (facultatif), liens |
 | Panneau sombre | `.panel .on-dark` | Résultats | Chiffres, citation |
 | Étapes | `.steps` | Méthode | `method.steps` (liste) |
 | Raisons | `.reasons` | À propos | `about.reasons` (liste) |
@@ -90,6 +91,7 @@ Inventorier ici avant de créer. Réutiliser par défaut. Un nouveau composant s
 ### Ce qui se construit tout seul
 
 - **Questions fréquentes** : ajouter, retirer ou réordonner un élément de `faq.items`. Google lit aussi ces questions.
+- **Clients** : ajouter un élément à `clients.items`. Le résultat reste vide s'il n'est pas vérifié; un lien vers une étude de cas s'ajoute dans `links`.
 - **Étapes de la méthode** : ajouter un élément à `method.steps` (`when`, `title`, `text`). Les quatre premières ont chacune leur pictogramme; les suivantes prennent le pictogramme de validation.
 - **Raisons « Pourquoi travailler avec moi »** : ajouter un élément à `about.reasons` (`title`, `text`).
 - **Chiffres des résultats** : `num1`/`num2` (nombre entier, animé), avec `before` et `after` pour le format, par langue : `+` et `%` pour une hausse, `$` avant le nombre en anglais et après en français pour un montant.

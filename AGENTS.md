@@ -53,6 +53,7 @@ Presque tout se fait dans **`src/content/site.json`**, un seul fichier bilingue 
 | Un texte de la page | La section correspondante de `site.json` : `hero`, `services` (une carte par élément de `services.items`), `results`, `jargon`, `method`, `about`, `booking`, `footer`, `faq` |
 | Le bouton principal | `cta.primary` |
 | Une question fréquente (ajouter, retirer, réordonner) | `faq.items` |
+| Un client (ajouter, retirer, réordonner) | `clients.items` (`name`, `kind`, `services`, `result` facultatif, `links`) |
 | Une étape de la méthode | `method.steps` (`when`, `title`, `text`) |
 | Une raison « Pourquoi travailler avec moi » | `about.reasons` (`title`, `text`) |
 | Un chiffre des résultats | `results.num1` / `num2` (nombre entier), avec `before` et `after` pour le format par langue (`+` et `%`, ou `10 $` en français et `$10` en anglais) |

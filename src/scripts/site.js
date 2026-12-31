@@ -176,7 +176,7 @@
   if (!("IntersectionObserver" in window)) return;
 
   /* ---- Navigation active et indicateur de section ---- */
-  var names = { services: ["01", "Services"], resultats: ["02", "Résultats"], methode: ["03", "Méthode"], apropos: ["04", "À propos"], faq: ["05", "FAQ"], contact: ["06", "Réservation"] };
+  var names = { services: ["01", "Services"], resultats: ["02", "Résultats"], clients: ["03", "Clients"], methode: ["04", "Méthode"], apropos: ["05", "À propos"], faq: ["06", "FAQ"], contact: ["07", "Réservation"] };
   var links = document.querySelectorAll(".nav ul a");
   var ro = document.getElementById("readout"), roIdx = document.getElementById("ro-idx"), roName = document.getElementById("ro-name");
   var order = Object.keys(names);
