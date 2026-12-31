@@ -422,8 +422,8 @@
       {
         "q_fr": "Que comprend votre travail en SEO?",
         "q_en": "What does your SEO work include?",
-        "a_fr": "J'organise vos catégories, j'améliore vos fiches produits et j'écris les titres et descriptions affichés dans Google. Je crée aussi des guides qui répondent aux questions de vos clients. Chez Primeau Vélo, j'ai travaillé sur le menu, les catégories et le blogue.",
-        "a_en": "I organize your categories, improve your product pages, and write the titles and descriptions shown on Google. I also create guides that answer your customers' questions. At Primeau Vélo, I worked on the menu, the categories and the blog."
+        "a_fr": "J'organise vos catégories, j'améliore vos fiches produits et j'écris les titres et descriptions affichés dans Google. Je crée aussi des guides qui répondent aux questions de vos clients.",
+        "a_en": "I organize your categories, improve your product pages, and write the titles and descriptions shown on Google. I also create guides that answer your customers' questions."
       },
       {
         "q_fr": "Quelle est la différence entre le SEO et le GEO?",
@@ -432,8 +432,8 @@
         "a_en": "SEO helps your store appear in Google's results. GEO helps tools like ChatGPT, Perplexity and Gemini find your pages and cite them in their answers. Both share the same foundation: clear, useful, up-to-date pages."
       },
       {
-        "q_fr": "Comment faire citer ma boutique par ChatGPT?",
-        "q_en": "How can I get ChatGPT to cite my store?",
+        "q_fr": "Comment faire citer ma boutique par les outils d'IA?",
+        "q_en": "How can I get AI tools to cite my store?",
         "a_fr": "Personne ne peut garantir une citation. Vous augmentez vos chances avec des pages qui répondent directement aux questions de vos clients, des fiches produits complètes et des mentions de votre marque sur d'autres sites fiables.",
         "a_en": "Nobody can guarantee a citation. You improve your odds with pages that answer your customers' questions directly, complete product pages, and mentions of your brand on other trusted sites."
       },
