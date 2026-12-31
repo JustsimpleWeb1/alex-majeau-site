@@ -404,14 +404,14 @@
       {
         "q_fr": "Combien coûtent vos services?",
         "q_en": "How much do your services cost?",
-        "a_fr": "Mes mandats commencent à [X] $ par mois. Le prix dépend des services choisis et de la taille de votre catalogue. Pour la publicité, vous payez votre budget directement à Google et à Meta.",
-        "a_en": "My engagements start at $[X] per month. The price depends on the services you choose and the size of your catalogue. For advertising, you pay your budget directly to Google and Meta."
+        "a_fr": "Mes mandats commencent à 1 000 $ par mois. Le prix dépend des services choisis et de la taille de votre catalogue. Pour la publicité, vous payez votre budget directement à Google et à Meta.",
+        "a_en": "My engagements start at $1,000 per month. The price depends on the services you choose and the size of your catalogue. For advertising, you pay your budget directly to Google and Meta."
       },
       {
         "q_fr": "Quel budget publicitaire faut-il au minimum?",
         "q_en": "What's the minimum ad budget?",
-        "a_fr": "Je recommande au moins [X] $ par mois. Avec moins, les plateformes n'ont pas assez de données pour bien diffuser vos publicités.",
-        "a_en": "I recommend at least $[X] per month. With less, the platforms don't have enough data to deliver your ads well."
+        "a_fr": "Je recommande au moins 500 $ par mois. Avec moins, les plateformes n'ont pas assez de données pour bien diffuser vos publicités.",
+        "a_en": "I recommend at least $500 per month. With less, the platforms don't have enough data to deliver your ads well."
       },
       {
         "q_fr": "Combien de temps avant de voir des résultats?",
