@@ -59,6 +59,10 @@
         "en": "Search engine optimization (SEO)"
       },
       {
+        "fr": "Optimisation pour les moteurs d'IA (GEO)",
+        "en": "Generative engine optimization (GEO)"
+      },
+      {
         "fr": "Création de sites web",
         "en": "Web development"
       },
@@ -356,6 +360,8 @@
   "about": {
     "title_fr": "Pourquoi travailler avec moi",
     "title_en": "Why work with me",
+    "intro_fr": "Je suis Alexandre Majeau, consultant pour boutiques en ligne à Mirabel, au Québec. J'aide les détaillants à vendre plus grâce à la publicité payante, au SEO et à leur site web.",
+    "intro_en": "I'm Alexandre Majeau, an online store consultant based in Mirabel, Quebec. I help retailers sell more through paid advertising, SEO and their website.",
     "reasons": [
       {
         "title_fr": "Je connais le commerce en ligne de l'intérieur",
@@ -412,6 +418,24 @@
         "q_en": "How long before I see results?",
         "a_fr": "En publicité, les premiers ajustements donnent souvent des résultats en quelques semaines, et une stratégie complète prend de deux à trois mois à mettre au point. Le SEO demande plus de temps : comptez plusieurs mois.",
         "a_en": "With advertising, the first adjustments often show results within a few weeks, and a complete strategy takes two to three months to fine-tune. SEO takes longer: plan on several months."
+      },
+      {
+        "q_fr": "Que comprend votre travail en SEO?",
+        "q_en": "What does your SEO work include?",
+        "a_fr": "J'organise vos catégories, j'améliore vos fiches produits et j'écris les titres et descriptions affichés dans Google. Je crée aussi des guides qui répondent aux questions de vos clients. Chez Primeau Vélo, j'ai travaillé sur le menu, les catégories et le blogue.",
+        "a_en": "I organize your categories, improve your product pages, and write the titles and descriptions shown on Google. I also create guides that answer your customers' questions. At Primeau Vélo, I worked on the menu, the categories and the blog."
+      },
+      {
+        "q_fr": "Quelle est la différence entre le SEO et le GEO?",
+        "q_en": "What's the difference between SEO and GEO?",
+        "a_fr": "Le SEO aide votre boutique à apparaître dans les résultats de Google. Le GEO aide des outils comme ChatGPT, Perplexity et Gemini à trouver vos pages et à les citer dans leurs réponses. Les deux ont la même base : des pages claires, utiles et à jour.",
+        "a_en": "SEO helps your store appear in Google's results. GEO helps tools like ChatGPT, Perplexity and Gemini find your pages and cite them in their answers. Both share the same foundation: clear, useful, up-to-date pages."
+      },
+      {
+        "q_fr": "Comment faire citer ma boutique par ChatGPT?",
+        "q_en": "How can I get ChatGPT to cite my store?",
+        "a_fr": "Personne ne peut garantir une citation. Vous augmentez vos chances avec des pages qui répondent directement aux questions de vos clients, des fiches produits complètes et des mentions de votre marque sur d'autres sites fiables.",
+        "a_en": "Nobody can guarantee a citation. You improve your odds with pages that answer your customers' questions directly, complete product pages, and mentions of your brand on other trusted sites."
       },
       {
         "q_fr": "Travaillez-vous avec Shopify, WooCommerce ou Magento?",

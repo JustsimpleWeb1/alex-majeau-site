@@ -284,6 +284,7 @@
 
   /* 5. Pourquoi moi */
   .about { padding: var(--s7) 0; }
+  .about-intro { font-size: 18px; line-height: 1.55; color: var(--ink-2); margin-bottom: var(--s4); }
   .about .link-arrow { margin-top: var(--s4); }
   .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: var(--s7); align-items: start; }
   .about-photo { aspect-ratio: 4 / 5; position: sticky; top: 110px; }

@@ -55,6 +55,7 @@ Presque tout se fait dans **`src/content/site.json`**, un seul fichier bilingue 
 | Une question fréquente (ajouter, retirer, réordonner) | `faq.items` |
 | Un client (ajouter, retirer, réordonner) | `clients.items` (`name`, `kind`, `services`, `result` et `note` facultatifs, `links`) |
 | Une étape de la méthode | `method.steps` (`when`, `title`, `text`) |
+| La phrase de présentation (affichée et lue par Google) | `about.intro` |
 | Une raison « Pourquoi travailler avec moi » | `about.reasons` (`title`, `text`) |
 | Un chiffre des résultats | `results.num1` / `num2` (nombre entier), avec `before` et `after` pour le format par langue (`+` et `%`, ou `10 $` en français et `$10` en anglais) |
 | La citation | `results.quote`, `quoteName`, `quoteRole` (bloc masqué tant que `quote` est vide) |

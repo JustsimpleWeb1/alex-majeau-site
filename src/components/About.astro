@@ -12,6 +12,7 @@ const { t } = Astro.props;
     </figure>
     <div>
       <div class="sec-head" data-reveal style="margin-bottom:var(--s3)"><h2 id="apropos-titre">{t.about.title}</h2></div>
+      <p class="about-intro" data-reveal>{t.about.intro}</p>
       <ol class="reasons" data-reveal>
         {t.about.reasons.map((reason) => (
           <li><div><h3>{reason.title}</h3><p>{reason.text}</p></div></li>
