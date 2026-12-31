@@ -206,6 +206,7 @@
   .client-work li { font-size: 16px; color: var(--ink-2); padding: var(--s1) 0; border-top: 1px solid var(--line); }
   .client-foot { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); border-top: 1px solid var(--line); }
   .client-result { flex-basis: 100%; font-weight: 700; line-height: 1.35; }
+  .client-note { flex-basis: 100%; font-size: 16px; color: var(--ink-2); }
 
   /* 4. Méthode */
   .method { padding: var(--s7) 0; background: var(--paper-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }

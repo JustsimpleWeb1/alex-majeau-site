@@ -80,7 +80,7 @@ Inventorier ici avant de créer. Réutiliser par défaut. Un nouveau composant s
 | Lien fléché | `.link-arrow` | À propos | : |
 | Carte de service | `.svc` dans `.svc-trio` (trois colonnes, une sur mobile) | Services | `services.items` : étiquette, titre, texte et points des 3 services |
 | Maquettes de service | `.ui-shop`, `.ui-serp`, `.ui-store` | Publicité, SEO, sites web | Étiquettes dans `src/i18n` |
-| Carte de client | `.svc .client` dans `.client-grid` (deux colonnes, une sur mobile) | Mes clients | `clients.items` : nom, activité, services, résultat (facultatif), liens |
+| Carte de client | `.svc .client` dans `.client-grid` (deux colonnes, une sur mobile) | Mes clients | `clients.items` : nom, activité, services, résultat et note (facultatifs), liens |
 | Panneau sombre | `.panel .on-dark` | Résultats | Chiffres, citation |
 | Étapes | `.steps` | Méthode | `method.steps` (liste) |
 | Raisons | `.reasons` | À propos | `about.reasons` (liste) |
