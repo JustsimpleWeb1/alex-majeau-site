@@ -2,7 +2,6 @@
 import { Image } from 'astro:assets';
 import type { Dict } from '../i18n';
 import portrait from '../assets/alexandre-majeau-portrait.jpg';
-import avatar from '../assets/alexandre-majeau-avatar.jpg';
 interface Props { t: Dict; }
 const { t } = Astro.props;
 ---
@@ -10,7 +9,7 @@ const { t } = Astro.props;
   <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
   <div class="wrap hero-inner">
     <div>
-      <div class="byline reveal-load d1"><Image class="avatar" src={avatar} alt="" width={120} height={120} loading="eager" /><span><strong>Alexandre Majeau</strong><small>{t.hero.role}</small></span></div>
+      <div class="byline reveal-load d1"><span><strong>Alexandre Majeau</strong><small>{t.hero.role}</small></span></div>
       <p class="kicker reveal-load d1"><span class="dot" aria-hidden="true"></span>{t.hero.role}</p>
       <h1 id="hero-titre" class="display mask-in">{t.hero.titleStart} <span class="hl">{t.hero.titleHl}</span>{t.hero.titleEnd && ` ${t.hero.titleEnd}`}</h1>
       <p class="lede reveal-load d3">{t.hero.lede}</p>
