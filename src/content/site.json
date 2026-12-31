@@ -404,8 +404,8 @@
       {
         "q_fr": "Combien coûtent vos services?",
         "q_en": "How much do your services cost?",
-        "a_fr": "Mes mandats commencent à 1 000 $ par mois. Le prix dépend des services choisis et de la taille de votre catalogue. Pour la publicité, vous payez votre budget directement à Google et à Meta.",
-        "a_en": "My engagements start at $1,000 per month. The price depends on the services you choose and the size of your catalogue. For advertising, you pay your budget directly to Google and Meta."
+        "a_fr": "Mes mandats de publicité et de SEO commencent à 1 000 $ par mois. Le prix dépend des services choisis et de la taille de votre catalogue. Les sites web et les applications sont facturés par projet, selon une soumission. Pour la publicité, vous payez votre budget directement à Google et à Meta.",
+        "a_en": "My advertising and SEO engagements start at $1,000 per month. The price depends on the services you choose and the size of your catalogue. Websites and apps are billed per project, based on a quote. For advertising, you pay your budget directly to Google and Meta."
       },
       {
         "q_fr": "Quel budget publicitaire faut-il au minimum?",
