@@ -31,7 +31,6 @@ export const en: UiDict = {
   },
   "hero": {
     "seeResults": "See the results",
-    "photoCap": "Alex's photo · at work",
     "t1Title": "Google ad is live",
     "t1Sub": "“cross-country skis”",
     "t2Title": "New order",
@@ -46,20 +45,12 @@ export const en: UiDict = {
     "youTag": "You",
     "shoe": "Running shoe",
     "size": "Size",
-    "otherStore": "Other store",
-    "query": "composite hockey stick",
-    "sponsored": "Sponsored",
-    "adUrl": "· your-store.ca",
-    "adTitle": "Composite Hockey Sticks | Your Store",
-    "adDesc": "Try them in store, with delivery across Quebec. See the models in stock.",
-    "searchLabel": "Google Search",
     "yourStore": "Your store",
-    "postCollection": "Outdoor collection",
-    "postShop": "Shop now",
-    "socialLabel": "Facebook and Instagram",
-    "chartLabel": "Sales from advertising",
-    "chartPeriod": "6 months",
-    "trackLabel": "Sales tracking"
+    "query": "trail shoes",
+    "hit": "Trail shoes in stock",
+    "product": "Trail shoe",
+    "inStock": "In stock",
+    "addToCart": "Add to cart"
   },
   "results": {
     "quoteOpen": "“",
@@ -107,7 +98,6 @@ export const en: UiDict = {
   },
   "about": {
     "photoCap": "Alex's photo · sports setting",
-    "eduLabel": "Education",
     "linkedin": "View my LinkedIn profile"
   },
   "booking": {
@@ -153,7 +143,7 @@ export const en: UiDict = {
   "footer": {
     "navLabel": "Footer",
     "siteHeading": "Site",
-    "city": "Blainville, Quebec",
+    "city": "Mirabel, Quebec",
     "langs": "Service in English and French",
     "rights": "All rights reserved.",
     "cookies": "Cookie settings",

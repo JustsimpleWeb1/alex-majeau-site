@@ -8,7 +8,7 @@ const { t } = Astro.props;
   <div class="wrap faq-grid">
     <div class="faq-intro" data-reveal>
       <div class="sec-head" style="margin-bottom:0"><h2 id="faq-titre">{t.faq.title}</h2></div>
-      <p>{t.faq.intro} <a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p>{t.faq.intro}&nbsp;<a href={`mailto:${site.email}`}>{site.email}</a></p>
     </div>
     <div data-reveal>
       {t.faq.items.map((item, i) => (

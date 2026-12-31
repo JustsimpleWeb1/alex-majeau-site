@@ -13,21 +13,21 @@ const ogImage = url(t.seo.image);
 const home = url('/');
 
 // Données structurées (Person, ProfessionalService, WebSite, WebPage, FAQPage).
-const svcAnchors = ['etape-social', 'etape-recherche', 'etape-shopping', 'etape-suivi'];
-const svcNames = [t.seo.svc1, t.seo.svc2, t.seo.svc3, t.seo.svc4];
+const svcAnchors = ['service-publicite', 'service-seo', 'service-sites'];
+const svcNames = [t.seo.svc1, t.seo.svc2, t.seo.svc3];
 const jsonld = {
   '@context': 'https://schema.org',
   '@graph': [
     {
       '@type': 'Person', '@id': `${home}#alexandre`, name: 'Alexandre Majeau', jobTitle: t.seo.jobTitle, url: home,
-      address: { '@type': 'PostalAddress', addressLocality: 'Blainville', addressRegion: 'QC', addressCountry: 'CA' },
+      address: { '@type': 'PostalAddress', addressLocality: 'Mirabel', addressRegion: 'QC', addressCountry: 'CA' },
       alumniOf: { '@type': 'EducationalOrganization', name: "Cégep de l'Outaouais" },
       knowsLanguage: ['fr-CA', 'en-CA'], knowsAbout: t.seo.knowsAbout, sameAs: [site.linkedin],
     },
     {
       '@type': 'ProfessionalService', '@id': `${canonical}#service`, name: t.seo.serviceName, description: t.seo.serviceDesc,
       url: canonical, founder: { '@id': `${home}#alexandre` },
-      address: { '@type': 'PostalAddress', addressLocality: 'Blainville', addressRegion: 'QC', addressCountry: 'CA' },
+      address: { '@type': 'PostalAddress', addressLocality: 'Mirabel', addressRegion: 'QC', addressCountry: 'CA' },
       areaServed: { '@type': 'AdministrativeArea', name: t.seo.area }, availableLanguage: ['fr', 'en'],
       hasOfferCatalog: {
         '@type': 'OfferCatalog', name: t.seo.catalog,
