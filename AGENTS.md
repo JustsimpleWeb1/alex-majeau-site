@@ -57,7 +57,7 @@ Presque tout se fait dans **`src/content/site.json`**, un seul fichier bilingue 
 | Une étape de la méthode | `method.steps` (`when`, `title`, `text`) |
 | Une raison « Pourquoi travailler avec moi » | `about.reasons` (`title`, `text`) |
 | Un chiffre des résultats | `results.num1` / `num2` (nombre entier), avec `before` et `after` pour le format par langue (`+` et `%`, ou `10 $` en français et `$10` en anglais) |
-| La citation | `results.quote`, `quoteName`, `quoteRole` |
+| La citation | `results.quote`, `quoteName`, `quoteRole` (bloc masqué tant que `quote` est vide) |
 | Le titre ou la description Google | `seo.title` (60 caractères au maximum), `seo.description` (155 au maximum) |
 | Ce que Google comprend de lui | `seo` : `serviceName`, `jobTitle`, `serviceDesc`, `area`, `catalog`, `svc1` à `svc3`, `knowsAbout` |
 | La description des photos | `seo.heroPhotoAlt`, `seo.aboutPhotoAlt` |
