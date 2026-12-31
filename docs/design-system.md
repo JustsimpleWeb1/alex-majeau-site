@@ -78,7 +78,8 @@ Inventorier ici avant de créer. Réutiliser par défaut. Un nouveau composant s
 | Bouton principal | `.btn .btn-hi` | Haut de page, résultats, réservation | `cta.primary` (une seule action : réserver un appel) |
 | Bouton secondaire | `.btn .btn-line` | Haut de page | : |
 | Lien fléché | `.link-arrow` | À propos | : |
-| Carte de service | `.svc` | Services | Titre et texte des 4 services |
+| Carte de service | `.svc` dans `.svc-trio` (trois colonnes, une sur mobile) | Services | `services.items` : étiquette, titre, texte et points des 3 services |
+| Maquettes de service | `.ui-shop`, `.ui-serp`, `.ui-store` | Publicité, SEO, sites web | Étiquettes dans `src/i18n` |
 | Panneau sombre | `.panel .on-dark` | Résultats | Chiffres, citation |
 | Étapes | `.steps` | Méthode | `method.steps` (liste) |
 | Raisons | `.reasons` | À propos | `about.reasons` (liste) |
@@ -115,7 +116,7 @@ Alex peut essayer des changements visuels. Il compare ses versions dans le labo 
 
 **Reste chez Simon** :
 
-- **un nouveau service** : chaque carte de service a une petite maquette dessinée sur mesure (Shopping, recherche, publication, graphique);
+- **un nouveau service** : chaque carte de service a une petite maquette dessinée sur mesure (publicité, résultat Google, boutique en ligne);
 - **les photos** : à fournir en JPG, au moins 1600 px de large;
 - **la police** : Archivo et IBM Plex Mono sont chargées pour tout le site.
 

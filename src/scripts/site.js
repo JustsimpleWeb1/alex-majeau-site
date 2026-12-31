@@ -199,25 +199,6 @@
     if (!past) links.forEach(function (a) { a.classList.remove("active"); });
   }, { threshold: .15 }).observe(heroEl);
 
-  /* ---- Requête Google tapée en direct ---- */
-  var typed = document.querySelector(".typed"), search = document.querySelector(".ui-search");
-  if (typed && search) {
-    if (reduce) { typed.classList.add("done"); search.classList.add("show-ad"); }
-    else {
-      typed.textContent = "";
-      new IntersectionObserver(function (e, obs) {
-        if (!e[e.length - 1].isIntersecting) return;
-        obs.disconnect();
-        var txt = typed.dataset.text, i = 0;
-        setTimeout(function tick() {
-          typed.textContent = txt.slice(0, ++i);
-          if (i < txt.length) setTimeout(tick, 45 + Math.random() * 50);
-          else setTimeout(function () { typed.classList.add("done"); search.classList.add("show-ad"); }, 350);
-        }, 500);
-      }, { threshold: .6 }).observe(search);
-    }
-  }
-
   /* ---- Chiffres du rapport qui montent ---- */
   var sep = document.documentElement.lang.indexOf("en") === 0 ? "," : "\u00a0";
   var fmt = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, sep); };
