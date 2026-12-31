@@ -41,10 +41,32 @@ export type Dict = {
     (K extends keyof Content ? Content[K] : {});
 };
 
+// Fin de paragraphe : les deux derniers mots restent ensemble (espace insécable),
+// pour ne jamais laisser un mot seul sur la dernière ligne. Un signe isolé ($, %) ne compte pas comme un mot.
+// Le grand titre est en trois morceaux : sa taille sur mobile (site.css) règle ses fins de lignes.
+const PARTS = ['titleStart', 'titleHl', 'titleEnd'];
+const NBSP = '\u00a0';
+const keepEnd = (text: string): string => {
+  const words = text.split(' ');
+  if (words.length < 3 || text.includes('<')) return text;
+  let from = words.length - 2;
+  while (from > 1 && words.slice(from).filter((w) => /[\p{L}\d]/u.test(w)).length < 2) from--;
+  const end = words.slice(from).join(NBSP);
+  return end.length > 28 ? text : [...words.slice(0, from), end].join(' ');
+};
+const keepEnds = (value: unknown): unknown => {
+  if (typeof value === 'string') return keepEnd(value);
+  if (Array.isArray(value)) return value.map(keepEnds);
+  if (value === null || typeof value !== 'object') return value;
+  return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, PARTS.includes(k) ? v : keepEnds(v)]));
+};
+
 const merge = (ui: UiDict, lang: Lang): Dict => {
   const content = pick(siteContent, lang) as Content;
   const out: Record<string, unknown> = { ...ui };
   for (const [k, v] of Object.entries(content)) out[k] = { ...(out[k] as object), ...v };
+  // Le référencement (seo) garde ses espaces ordinaires.
+  for (const k of Object.keys(out)) if (k !== 'seo') out[k] = keepEnds(out[k]);
   return out as Dict;
 };
 

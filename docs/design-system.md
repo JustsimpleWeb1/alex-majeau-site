@@ -58,6 +58,8 @@ Contrastes calculés (norme : 4,5 pour le texte, 3 pour les éléments graphique
 
 Un seul h1 par page (le grand titre). Chaque section commence par un h2.
 
+**Fins de lignes** : jamais un mot seul sur la dernière ligne. `src/i18n/index.ts` garde les deux derniers mots de chaque texte ensemble, et `site.css` équilibre les titres (`text-wrap: balance`) et les paragraphes (`text-wrap: pretty`). Rien à faire en écrivant dans `site.json`.
+
 ### Espacements, rayons, mouvement
 
 - Espacements sur une grille de 8 px : `--s1` (8) à `--s8` (128). Les sections ont `var(--s7) 0` de marge haut et bas, `var(--s6) 0` sur mobile.
@@ -76,13 +78,14 @@ Inventorier ici avant de créer. Réutiliser par défaut. Un nouveau composant s
 | Bouton principal | `.btn .btn-hi` | Haut de page, résultats, réservation | `cta.primary` (une seule action : réserver un appel) |
 | Bouton secondaire | `.btn .btn-line` | Haut de page | : |
 | Lien fléché | `.link-arrow` | À propos | : |
-| Carte de service | `.svc` | Services | Titre et texte des 4 services |
+| Carte de service | `.svc` dans `.svc-trio` (trois colonnes, une sur mobile) | Services | `services.items` : étiquette, titre, texte et points des 3 services |
+| Maquettes de service | `.ui-shop`, `.ui-serp`, `.ui-store` | Publicité, SEO, sites web | Étiquettes dans `src/i18n` |
 | Panneau sombre | `.panel .on-dark` | Résultats | Chiffres, citation |
 | Étapes | `.steps` | Méthode | `method.steps` (liste) |
 | Raisons | `.reasons` | À propos | `about.reasons` (liste) |
 | Faits | `.facts` | À propos | `fact1`, `fact2` |
 | Question fréquente | `details` dans `.faq` | FAQ | `faq.items` (liste) |
-| Emplacement photo | `.shot` | Haut de page, À propos | Description dans `seo` |
+| Emplacement photo | `.shot`, avec `.has-photo` quand la photo est en place (fond clair, image recadrée) | Haut de page, À propos | Description dans `seo` |
 
 ### Ce qui se construit tout seul
 
@@ -113,7 +116,7 @@ Alex peut essayer des changements visuels. Il compare ses versions dans le labo 
 
 **Reste chez Simon** :
 
-- **un nouveau service** : chaque carte de service a une petite maquette dessinée sur mesure (Shopping, recherche, publication, graphique);
+- **un nouveau service** : chaque carte de service a une petite maquette dessinée sur mesure (publicité, résultat Google, boutique en ligne);
 - **les photos** : à fournir en JPG, au moins 1600 px de large;
 - **la police** : Archivo et IBM Plex Mono sont chargées pour tout le site.
 
